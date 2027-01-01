@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ben Ginzberg</title>
+<meta name="claude:search" content="A one-page personal site for Ben Ginzberg, a Senior UX Designer and design educator. It summarizes work at Environment and Climate Change Canada, KPMG and Paystone, with email contact. Minimal serif-and-sans typography in a single centred column.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --heading: #000;
+    --text: #2e2e2e;
+    --eccc: #FF0000;
+    --kpmg: #003087;
+    --paystone: #5985DB;
+    --serif: "Instrument Serif", Georgia, serif;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  
+  *, *::before, *::after { box-sizing: inherit; }
+  html { height: 100%; scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    margin: 0;
+    min-height: 100%;
+    display: grid;
+    place-items: center;
+    padding: 3rem 1.5rem;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 1.0625rem/1.24 "DM Sans", system-ui, sans-serif;
+  }
+  main { width: 100%; max-width: 37.5rem; }
+  h1 {
+    margin: 0 0 1.5rem;
+    color: var(--heading);
+    font: 400 clamp(2.25rem, 8vw, 2.6rem)/1.15 var(--serif);
+  }
+  p { margin: 0 0 1.9rem; }
+  p:last-child { margin-bottom: 0; }
+  a {
+    color: inherit;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    overflow-wrap: anywhere;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 2px; }
+  .work { font: italic 400 1.17em/1 var(--serif); }
+  .eccc { color: var(--eccc); }
+  .kpmg { color: var(--kpmg); }
+  .paystone { color: var(--paystone); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ben Ginzberg is a Senior UX Designer and a design educator.</h1>
+
+  <!-- Replace each href="#" below with the real link -->
+  <p>If you want to hear about how at <a class="work eccc" target="_blank" href="https://www.canada.ca/en/environment-climate-change.html">Environment &amp; Climate Change Canada</a> I am helping modernize enterprise and public facing applications…</p>
+
+  <p>Or how at <a class="work kpmg" target="_blank" href="https://www.kpmg.ca/">KPMG</a> I delivered on usability and accessibility improvements for public-sector clients…</p>
+
+  <p>Or even about my time at <a class="work paystone" target="_blank" href="https://www.paystone.com/">Paystone</a>, where I assisted in building their B2B reputation management software…</p>
+
+  <p>You’re more than welcome to email me at <a href="mailto:ginzbergben@gmail.com">ginzbergben@gmail.com</a> or reach out to me on my <a href="https://www.linkedin.com/in/bginzberg/" target="_blank">LinkedIn</a>.</p>
+
+  <p>I look forward to hearing from you!</p>
+</main>
+</body>
+</html>
